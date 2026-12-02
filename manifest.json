@@ -1,7 +1,7 @@
 {
   "name": "empathy-pixel-app",
   "vendor": "gandhi",
-  "version": "0.0.7",
+  "version": "0.0.8",
   "title": "Empathy Pixel App",
   "description": "Pixel App for Empathy",
   "builders": {
@@ -19,7 +19,8 @@
     "vtex.order-manager": "0.x",
     "vtex.styleguide": "9.x",
     "vtex.pixel-manager": "1.x",
-    "vtex.session-client": "1.x"
+    "vtex.session-client": "1.x",
+    "vtex.device-detector": "0.x"
   },
   "peerDependencies": {
     "vtex.wish-list": "1.x"
